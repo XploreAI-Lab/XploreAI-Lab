@@ -10,7 +10,11 @@ We investigate cutting-edge directions in AI, with a particular focus on:
 - AI for bioinformatics  
 - AI for biomedical engineering
 - AI for cyberspace security
-- Security for AI  
+- 
+### • AI Safety and Security
+- Trustworthiness and robustness of AI systems  
+- AI safety, alignment, and risk mitigation  
+- Defense against adversarial, poisoning, and backdoor threats
 
 ## 🎯 Our Mission
 
