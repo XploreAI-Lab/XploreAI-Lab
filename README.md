@@ -19,9 +19,9 @@ We investigate cutting-edge directions in AI, with a particular focus on:
 ## 🎯 Our Mission
 
 At XploreAI-Lab, we aim to:
-- Build **trusted and responsible AI theories and technologies**
+- Build trusted and responsible AI theories and technologies
 - Explore how AI can safely and effectively support critical real-world applications
-- Advance AI research that **enhances social well-being and benefits humanity**
+- Advance AI research that enhances social well-being and benefits humanity
 
 ## 🌍 Vision
 
@@ -33,7 +33,3 @@ Our vision is to develop AI systems that are:
 - **Beneficial to society**
 
 Through open science and collaborative research, we strive to push the boundaries of AI while ensuring its positive impact on the world.
-
----
-
-Feel free to explore our open-source projects, research, and ongoing work!
